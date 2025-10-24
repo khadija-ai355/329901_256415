@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>ادخال معلومات تطبيق</title>
+    <link rel="stylesheet" href="Style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+     <h1 class="font">AI Apps</h1>
+     <div class="menu">
+        <ul>
+            <li><a href="home.html">الصفحة الرئيسية</a></li>
+             <li><a href="AboutUs.html">من نحن</a></li>
+             <li><a href="apps.html">التطبيقات</a></li>
+            <li><a href="add_app.html">ادخال معلومات تطبيق</a></li>
+         </ul>
+     </div>
+     <form id="addAppForm">
+        <table class="border">
+            <tr>
+                <td class="bordertd">اسم التطبيق: </td>
+                <td class="bordertd"><input type="text" name="appname" id="appname" size="30" required/></td>
+            </tr>
+            <tr>
+                <td class="bordertd">اسم الشركة المطورة: </td>
+                <td class="bordertd"><input type="text" name="companyname" id="companyname" size="30" required/></td>
+            </tr>
+            <tr>
+                <td class="bordertd">مجال الاستخدام: </td>
+                <td class="bordertd"><select id="category" name="category" required>
+                    <option value="">اختر المجال</option>
+                    <option value="Robotics">Robotics</option>
+                    <option value="Education">Education</option>
+                    <option value="E-Commerce">E-Commerce</option>
+                </select></td>
+            </tr>
+            <tr>
+                <td class="bordertd">مجاني أم لا: </td>
+                <td class="bordertd"><select name="free" required>
+                    <option value="">اختر</option>
+                    <option id="freeyes" value="نعم">نعم</option>
+                    <option id="freeno" value="لا">لا</option>
+                </select></td>
+            </tr>
+            <tr>
+                <td class="bordertd">الموقع الالكتروني: </td>
+                <td class="bordertd"><input type="url" name="website" id="website" placeholder="http://www.aichat.com" required/></td>
+            </tr>
+            <tr>
+                <td class="bordertd">شرح مختصر: </td>
+                <td class="bordertd"><textarea id="description" name="description" rows="10" placeholder="أدخل شرحاً مختصراً عن التطبيق"></textarea></td>
+            </tr>
+        </table>
+        <p>
+            <input type="submit" value="ارسال"/>
+            <input type="reset" value="اعادة"/>
+        </p>
+     </form>
+    <script src="myFunctions.js"></script>
+</body>
+</html>

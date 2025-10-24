@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>التطبيقات</title>
+    <link rel="stylesheet" href="Style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+     <h1 class="font">AI Apps</h1>
+     <div class="menu">
+        <ul>
+            <li><a href="home.html">الصفحة الرئيسية</a></li>
+             <li><a href="AboutUs.html">من نحن</a></li>
+             <li><a href="apps.html">التطبيقات</a></li>
+            <li><a href="add_app.html">ادخال معلومات تطبيق</a></li>
+         </ul>
+     </div>
+    <table border="2">
+        <tr>
+            <th>اسم التطبيق</th>
+            <th>اسم الشركة المطورة</th>
+            <th>مجاني أم لا</th>
+            <th>مجال الاستخدام</th>
+            <th>التفاصيل</th>
+        </tr>
+        <tr>
+            <td>AIChat</td>
+            <td>OpenAI</td>
+            <td>نعم</td>
+            <td>Education</td>
+            <td><button class="details-btn" data-target="details1">تفاصيل</button></td>
+        </tr>
+        <tr id="details1" style="display: none;">
+            <td colspan="5">
+            <div class="details">
+                <p>تطبيق ذكاء اصطناعي للمحادثة والتعليم عن بعد</p>
+                <img src="images/aichat.jpg.jpg" width="200" alt="AIChat"><br/>
+                <a href="http://www.aichat.com">aichat</a>
+            </div>
+            </td>
+        </tr>
+        <tr>
+            <td>RoboHelper</td>
+            <td>RoboTech</td>
+            <td>لا</td>
+            <td>Robotics</td>
+            <td><button class="details-btn" data-target="details2">تفاصيل</button></td>
+        </tr>
+        <tr id="details2" style="display: none;">
+            <td colspan="5">
+            <div class="details">
+                <p>مساعد روبوتي لأتمتة الأعمال المنزلية والصناعية</p>
+                <img src="images/robohelper.jpg.jpg" width="200" alt="RoboHelper"><br/>
+                <a href="http://www.robohelper.com">robohelper</a>
+            </div>
+            </td>
+        </tr>
+        <tr>
+            <td>ShopSmart</td>
+            <td>SmartTech</td>
+            <td>نعم</td>
+            <td>E-Commerce</td>
+            <td><button class="details-btn" data-target="details3">تفاصيل</button></td>
+        </tr>
+        <tr id="details3" style="display: none;">
+            <td colspan="5">
+            <div class="details">
+                <p>تطبيق ذكي لإدارة التسوق عبر الإنترنت وتحليل الأسعار</p>
+                <img src="images/shopsmart.jpg.jpg" width="200" alt="ShopSmart"><br/>
+                <a href="http://www.shopsmart.com">shopsmart</a>
+            </div>
+            </td>
+        </tr>
+        <tr>
+            <td>EduBot</td>
+            <td>LearnAI</td>
+            <td>نعم</td>
+            <td>Education</td>
+            <td><button class="details-btn" data-target="details4">تفاصيل</button></td>
+        </tr>
+        <tr id="details4" style="display: none;">
+            <td colspan="5">
+            <div class="details">
+                <P>روبوت تعليمي يقدم محتوى تفاعلي للطلاب</P>
+                <img src="images/edubot.jpg.jpg" width="200" alt="EduBot"><br/>
+                <a href="http://www.edubot.com">edubot</a>
+            </div>
+            </td>
+        </tr>
+        <tr>
+            <td>MarketAI</td>
+            <td>BizSmart</td>
+            <td>لا</td>
+            <td>E-Commerce</td>
+            <td><button class="details-btn" data-target="details5">تفاصيل</button></td>
+        </tr>
+        <tr id="details5" style="display: none;">
+            <td colspan="5">
+            <div class="details">
+                <p>تحليل ذكي لسوق التجارة الإلكترونية وتحسين المبيعات</p>
+                <img src="images/marketai.jpg.jpg" width="200" alt="MarketAI"><br/>
+                <a href="http://www.marketai.com">marketai</a><br/>
+                <audio src="audio/m.wav" controls autoplay>
+                Your browser does not support the audio element.
+                </audio>
+            </div>
+            </td>
+        </tr>
+    </table>
+    <script src="myFunctions.js"></script>
+</body>
+</html>
